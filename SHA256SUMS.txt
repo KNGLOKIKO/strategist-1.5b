@@ -1,0 +1,2 @@
+15ba9f5a3e7ad147f866c0ee9c439c4208f7c00d00192839a79314f7619f60af  strategist-1.5b-q4_k_m.gguf
+4d226bed75d4c2f8e6843c2df42cc427ed538e15eedb33c70c68e90c972e0f31  adapter_model.safetensors

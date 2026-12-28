@@ -1,0 +1,7 @@
+strategist-1.5b
+Copyright 2026 KNGLOKIKO
+
+This product includes a LoRA adapter and a merged, quantized derivative
+of Qwen2.5-1.5B-Instruct, developed by the Qwen team (Alibaba Cloud),
+used under the Apache License 2.0.
+Base model: https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct

@@ -104,3 +104,16 @@ user 段三行——关系、背景、对方消息。背景里可以带立场与
 本仓库代码、adapter 与 GGUF 权重以 Apache-2.0 发布，见 [LICENSE](LICENSE)。
 基座 Qwen2.5-1.5B-Instruct 版权归其原作者，同样为 Apache-2.0，
 出处见 [NOTICE](NOTICE)。使用与再分发请同时遵守基座许可证。
+
+
+## 权重下载与拼装
+
+Release 中的权重以 90MB 分片形式提供（strategist-1.5b-q4_k_m.gguf.part-00 至 part-10、adapter_model.safetensors.part-00 至 part-03），分片校验见 SHA256SUMS-shards.txt，整件校验见仓库根目录 SHA256SUMS.txt。下载全部分片后拼装：
+
+```bash
+cat strategist-1.5b-q4_k_m.gguf.part-* > strategist-1.5b-q4_k_m.gguf
+cat adapter_model.safetensors.part-* > adapter_model.safetensors
+sha256sum -c SHA256SUMS.txt
+```
+
+Windows 可用 `copy /b strategist-1.5b-q4_k_m.gguf.part-00+...+strategist-1.5b-q4_k_m.gguf.part-10 strategist-1.5b-q4_k_m.gguf` 依次拼接。
